@@ -4,7 +4,7 @@ Liquid uses a combination of objects, tags, and filters to load dynamic content.
 
 ## Objects
 
-Objects tell Liquid where to show content on a page. Objects are denoted by double curly braces: ```{{``` and ```}}```.
+Objects tell Liquid where to show content on a page. Objects are denoted by double curly braces: `{{` and `}}`.
 
 ``` {{ product.Description }} ```
 
@@ -16,7 +16,7 @@ The output, is simply a case of replacing the placeholder with text from your st
 
 ## Tags
 
-Tags make up the programming logic that tells templates what to do. They are denoted by curly braces and percent signs: ```{%``` and ```%}.```
+Tags make up the programming logic that tells templates what to do. They are denoted by curly braces and percent signs: `{%` and `%}`.
 
 The markup used in tags does not produce any visible text. This means that you can assign variables and create conditions and loops without showing any of the Liquid logic on the page.
 
@@ -36,4 +36,4 @@ Filters are used to modify the output of strings, numbers, variables, and object
 
 ``` {{ product.Description | Append: " (SALE!)" }}```
 
-The above would output ``` Awesome Shoes (SALE!) ```, without the filter the (SALE!) text would not be added.
+The above would output ` Awesome Shoes (SALE!) `, without the filter the (SALE!) text would not be added.
