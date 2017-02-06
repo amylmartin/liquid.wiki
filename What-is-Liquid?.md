@@ -6,11 +6,11 @@ Liquid uses a combination of objects, tags, and filters to load dynamic content.
 
 Objects tell Liquid where to show content on a page. Objects are denoted by double curly braces: `{{` and `}}`.
 
-``` {{ product.Description }} ```
+``` 
+{{ product.Description }} 
+```
 
-This would output the name of the product currently being viewed, for example:
-
-``` Awesome Shoes ```
+This would output the name of the product currently being viewed, for example: ``` Awesome Shoes ```
 
 The output, is simply a case of replacing the placeholder with text from your store.
 
@@ -34,6 +34,8 @@ In the above example if the answer to our if statement question is true we rende
 
 Filters are used to modify the output of strings, numbers, variables, and objects. Their purpose is to manipulate the data in some way so that it's format changes. 
 
-``` {{ product.Description | Append: " (SALE!)" }}```
+``` 
+{{ product.Description | Append: " (SALE!)" }}
+```
 
 The above would output ` Awesome Shoes (SALE!) `, without the filter the (SALE!) text would not be added.
