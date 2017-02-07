@@ -1,7 +1,7 @@
 Liquid tags are the programming logic that tells templates what to do. Tags are wrapped in: ```{% %}``` characters.
 
 * **Control flow tags**
-* * if
+** if
 * * unless
 * * else/elsif
 * * case/when
