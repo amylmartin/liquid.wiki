@@ -1,3 +1,25 @@
-Liquid tags are the programming logic that tells templates what to do. Tags are wrapped in: {% %} characters.
+Liquid tags are the programming logic that tells templates what to do. Tags are wrapped in: ```{% %}``` characters.
 
-Certain tags, such as for and cycle can take on parameters. Details for each parameter can be found in their respective sections.
+* **Control flow tags**
+* * if
+* * unless
+* * else/elsif
+* * case/when
+* * Multiple conditions (and/or)
+* **Iteration tags**
+* * for
+* * cycle
+* * tablerow
+* **Theme tags**
+* * comment
+* * include
+* * form
+* * javascript
+* * layout
+* * paginate
+* * raw
+* * schema
+* * section
+* * stylesheet
+* **Variable tags**
+* * assign
