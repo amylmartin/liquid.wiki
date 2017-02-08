@@ -51,7 +51,7 @@ General filters serve many different purposes including formatting, converting, 
 
 ## Array Filters
 
-### Join <a id="join"></a>
+### Join <a name="join"></a>
 Combines the items in an array into a single string.
 ```
 {{ product.Tags | Join: ", " }}
