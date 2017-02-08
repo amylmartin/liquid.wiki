@@ -1,11 +1,3 @@
-As well as allowing us to get data from our shop and displaying it in our templates, Liquid is also able to control exactly what is displayed in our templates using logic constructs and loops.
-
-For example, we can choose to show a different snippet of HTML depending on whether or not the currently viewed product is in stock.
-
-We are also able to use Liquid to output the same piece of code numerous times - for example a series of product images. Using loops allows us to output all the products associated with a product in a few lines of Liquid code.
-
-## Liquid Basics
-
 Now that you have a basic understanding of how Liquid works let's have a look at four key features and how they work in relation to theme development.
 
 ## Objects
