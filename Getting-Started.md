@@ -18,7 +18,7 @@ To summarise, Liquid output is very much like "find and replace". When rendering
 You'll also notice from these examples that Liquid uses the dot syntax for accessing data. The item preceding the dot is the variable, whereas the item after it is an attribute of that variable. For example our product variable above has both a title and description attribute.
 
 
-## Logic Tags
+## Tags
 
 Tags make up the programming logic that tells templates what to do. Tags are identified by curly braces and percent signs: `{%` and `%}`.
 
@@ -33,7 +33,7 @@ The markup used in tags does not produce any visible text. This means that you c
 In the above example we are controlling the output by using a simple if statement. If the answer to our question (if statement) is true we render the words "Hello", if it's false we won't render anything.
 
 
-Liquid logic tags allow us to control the flow of a template. For example we can highlight when a user is logged in. 
+Liquid tags allow us to control the flow of a template. For example we can highlight when a user is logged in. 
 
 ```
 {% if SignInDetails.SignedIn %}
