@@ -8,22 +8,41 @@ We are also able to use Liquid to output the same piece of code numerous times -
 
 Now that you have a basic understanding of how Liquid works let's have a look at four key features and how they work in relation to theme development.
 
-### Output
-As mentioned earlier the double parentheses ```{{ }}``` outputs a placeholder. Here are some examples of how this will  be used,
-```
+## Objects
+
+Objects are used to tell Liquid where to show content on a page. Objects are identified by using curly brackets `{{` and `}}`.
+
+``` 
 {{ Product.Title }}
-{{ Product.Description }}
+{{ Product.Description }} 
 ```
 
-The above examples will pull the relevant data from our shop and output it in place of the Liquid placeholder. ```{{ Product.Title }}``` would display the title of the product, for example 'Awesome Shoes' and  ```{{ Product.Description }}``` will display the description of that product 'A quality pair of shoes'.
+The above examples will pull the relevant data from our shop and output it in place of the Liquid placeholder. 
+
+```{{ Product.Title }}``` would display the title of the product, for example 'Nikon Camera' and  ```{{ Product.Description }}``` will display the description of that product 'One of the best camera's around!'.
 
 To summarise, Liquid output is very much like "find and replace". When rendering the template 3ex.net will go and find all instances of Liquid output tags and replace them with the relevant data from your store.
 
 You'll also notice from these examples that Liquid uses the dot syntax for accessing data. The item preceding the dot is the variable, whereas the item after it is an attribute of that variable. For example our product variable above has both a title and description attribute.
 
-### Logic
+
+## Logic Tags
+
+Tags make up the programming logic that tells templates what to do. Tags are identified by curly braces and percent signs: `{%` and `%}`.
+
+The markup used in tags does not produce any visible text. This means that you can assign variables and create conditions and loops without showing any of the Liquid logic on the page.
+
+``` 
+{% if user %}
+  Hello
+{% endif %} 
+```
+
+In the above example we are controlling the output by using a simple if statement. If the answer to our question (if statement) is true we render the words "Hello", if it's false we won't render anything.
+
 
 Liquid logic tags allow us to control the flow of a template. For example we can highlight when a user is logged in. 
+
 ```
 {% if SignInDetails.SignedIn %}
     Customer is signed in
@@ -31,11 +50,21 @@ Liquid logic tags allow us to control the flow of a template. For example we can
   Customer is not signed in
 {% endif %}
 ```
-As you will see the syntax for Liquid logic is slightly different to output. Instead of the ```{{ }}``` delimiters we use ```{% %}```.
 
 In the above example we are controlling what the output to our template is using a simple if, else, endif statement. In many ways if statements are like questions.
 
 In the above example if the answer to our if statement question is true we render the words ```Customer is signed in```, if it's false our template carries on and outputs the text following our {% else %} clause - in this case ```Customer is not signed in```.
+
+## Filters
+
+Filters are used to modify the output of strings, numbers, variables, and objects. Their purpose is to manipulate the data in some way so that it's format changes. 
+
+``` 
+{{ product.Description | Append: " (SALE!)" }}
+```
+
+The above would output ` Nikon Camera (SALE!) `, without the filter the (SALE!) text would not be added.
+
 
 ### Operators
 
