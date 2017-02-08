@@ -1,9 +1,7 @@
 Liquid tags are the programming logic that tells templates what to do. Tags are wrapped in: ```{% %}``` characters.
 
 * **Control flow tags**
-
 Control flow tags create conditions that decide whether blocks of Liquid code get executed.
-
     * [if](#if)
     * [unless](#unless)
     * [else/elsif](#else/elseif)
