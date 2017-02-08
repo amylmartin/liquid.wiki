@@ -1,4 +1,4 @@
-Now that you have a basic understanding of how Liquid works let's have a look at four key features and how they work in relation to theme development.
+Now that you have a know what Liquid is let's have a look at four key features and how they work in relation to theme development.
 
 ## Objects
 
