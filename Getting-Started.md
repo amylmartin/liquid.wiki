@@ -47,6 +47,8 @@ In the above example we are controlling what the output to our template is using
 
 In the above example if the answer to our if statement question is true we render the words ```Customer is signed in```, if it's false our template carries on and outputs the text following our {% else %} clause - in this case ```Customer is not signed in```.
 
+*__You can view a full list of tags [here](Tags)__*
+
 ## Filters
 
 Filters are used to modify the output of strings, numbers, variables, and objects. Their purpose is to manipulate the data in some way so that it's format changes. 
@@ -57,6 +59,7 @@ Filters are used to modify the output of strings, numbers, variables, and object
 
 The above would output ` Nikon Camera (SALE!) `, without the filter the (SALE!) text would not be added.
 
+*__You can view a full list of filters [here](Filters)__*
 
 ### Operators
 
