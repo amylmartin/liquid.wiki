@@ -4,19 +4,19 @@ Liquid uses a combination of objects, tags, and filters to load dynamic content.
 
 ## Objects
 
-Objects tell Liquid where to show content on a page. Objects are denoted by double curly braces: `{{` and `}}`.
+Objects are used to tell Liquid where to show content on a page. Objects are identified by using curly brackets `{{` and `}}`.
 
 ``` 
 {{ product.Description }} 
 ```
 
-This would output the name of the product currently being viewed, for example: ``` Awesome Shoes ```
+The above example would output the name of the product currently being viewed, for example: ```Nikon Camera```
 
 The output, is simply a case of replacing the placeholder with text from your store.
 
 ## Tags
 
-Tags make up the programming logic that tells templates what to do. They are denoted by curly braces and percent signs: `{%` and `%}`.
+Tags make up the programming logic that tells templates what to do. Tags are identified by curly braces and percent signs: `{%` and `%}`.
 
 The markup used in tags does not produce any visible text. This means that you can assign variables and create conditions and loops without showing any of the Liquid logic on the page.
 
@@ -26,9 +26,7 @@ The markup used in tags does not produce any visible text. This means that you c
 {% endif %} 
 ```
 
-In the above example we are controlling the output by using a simple if statement. In many ways if statements are like questions.
-
-In the above example if the answer to our if statement question is true we render the words "Hello", if it's false we won't render anything.
+In the above example we are controlling the output by using a simple if statement. If the answer to our question (if statement) is true we render the words "Hello", if it's false we won't render anything.
 
 ## Filters
 
@@ -38,4 +36,4 @@ Filters are used to modify the output of strings, numbers, variables, and object
 {{ product.Description | Append: " (SALE!)" }}
 ```
 
-The above would output ` Awesome Shoes (SALE!) `, without the filter the (SALE!) text would not be added.
+The above would output ` Nikon Camera (SALE!) `, without the filter the (SALE!) text would not be added.
